@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "min-sunbird": "2026.12.06.2239",
-  "sdk": "ad03d8db1b5c075e0254d4c4a801d752c4f7d028",
+  "min-sunbird": "2026.12.15.0340",
+  "sdk": "de415958b80111ed5f5f2e121dac14a74a66328b",
   "plugins": [
     {
       "description": "Unlocks Nitro stream quality, themes and app icons, sends custom emojis and stickers as links, and renders fake emojis, stickers, and GIFs as real ones",
