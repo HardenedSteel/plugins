@@ -1,0 +1,21 @@
+{
+  "description": "Draws a theme's @shader background behind Discord's window",
+  "version": "0.2.1",
+  "author": "acasamit, mantikafasi",
+  "platform": [
+    "windows-x86_64",
+    "linux-x86_64",
+    "macos-arm64"
+  ],
+  "warning": "Downloads and runs native code inside Discord to draw background shaders",
+  "min-sunbird": "2026.12.06.2239",
+  "name": "shader-background",
+  "format": "wasm",
+  "sha256": "0e925dc99c146694b8eee6580f38b4f39ed244dc2b4f81de8410e00d96de3444",
+  "crc32": 777595138,
+  "native": {
+    "shader-background-linux-x86_64.so": "156a222e4aaca605b475415e4a50440115c85cfc0e7113d6d1439ea1f636176d",
+    "shader-background-macos-arm64.dylib": "23af380ef3a88918bf44d16a61f5fb7b56fd584594064ada2cae6dd837879254",
+    "shader-background-windows-x86_64.dll": "94df405dc4e5b7b18dc2945bac765143ae83f264b8482964ebbd71ad001347f3"
+  }
+}
