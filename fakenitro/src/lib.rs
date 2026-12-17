@@ -702,6 +702,7 @@ fn sticker_link(id: u64, sticker: &Sticker, options: &Options) -> String {
    url.push_str(options.sticker_size.as_str());
    url.push_str("&name=");
    encode_component(&sticker.name, &mut url);
+   url.push_str("&lossless=true");
    options.linked(&sticker.name, url)
 }
 
